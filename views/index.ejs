@@ -1,0 +1,8 @@
+<h1>Notes</h1>
+<form method="POST" action="/notes">
+  <input name="text" required>
+  <button>Add</button>
+</form>
+<ul>
+  <% notes.forEach(n => { %><li><%= n.text %></li><% }) %>
+</ul>
